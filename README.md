@@ -2,10 +2,10 @@
 Three repos need to be cloned for the project to run. You will also need to have a recent version of Docker running on the devices.
 
 ## Backend
-`git clone https://gitlab.mi.hdm-stuttgart.de/mwa/ss24/community/backend-chat-app.git`
+`git clone https://gitlab.mi.hdm-stuttgart.de/mwa/ss24/community/backend.git `
 
 ## Frontend
-`git clone https://gitlab.mi.hdm-stuttgart.de/mwa/ss24/community/frontend-chat-app.git`
+`git clone https://gitlab.mi.hdm-stuttgart.de/mwa/ss24/community/frontend.git`
 `
 
 ## .env files
