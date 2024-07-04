@@ -7,7 +7,7 @@ services:
     ports:
       - "27017:27017"
     volumes:
-      - mongodb_data:/data/db
+      - mongodb_data_test:/data/db
     environment:
       MONGO_INITDB_ROOT_USERNAME: admin
       MONGO_INITDB_ROOT_PASSWORD: hello123
@@ -21,6 +21,8 @@ services:
       - "3000:3000"
     environment:
       MONGO_URL: "mongodb://admin:hello123@mongodb:27017"
+    env_file:
+      - ./backend/.env
     depends_on:
       - mongodb
 
@@ -35,5 +37,5 @@ services:
       - backend
 
 volumes:
-  mongodb_data:
+  mongodb_data_test:
     driver: local
