@@ -11,7 +11,10 @@ Three repos need to be cloned for the project to run. You will also need to have
 The appropriate .env file must then be added to the frontend and backend repo. This is part of the security policy. Otherwise the project will not start.
 
 ##
-`docker-compose up -d`
+`docker-compose up --build`
+
+##
+Open http://localhost:4200/
 
 
 

@@ -14,3 +14,5 @@ frontend/
 !.vscode/tasks.json
 !.vscode/launch.json
 !.vscode/extensions.json
+frontend-old
+chat-app.code-workspace
